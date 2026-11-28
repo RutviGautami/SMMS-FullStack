@@ -1,0 +1,14 @@
+# Node / Express / React
+node_modules/
+client/node_modules/
+server/node_modules/
+client/build/
+build/
+dist/
+
+# Env & Logs
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
