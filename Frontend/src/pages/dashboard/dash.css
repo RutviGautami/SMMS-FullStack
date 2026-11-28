@@ -1,0 +1,48 @@
+
+.dashboard-container {
+    display: flex;
+}
+
+.left-section {
+    padding-left: 43px;
+    padding-top: 116px;
+    width:35%;
+    /* border: 5px solid black; */
+}
+
+.right-section {
+    margin-right: 110px;
+    margin-top: 110px;
+    width:65%;
+    padding: 50px;
+    text-align: center;
+    padding-top: 180px;
+    font-size: 50px;
+}
+
+img{
+    height: 400px;
+    width:400px;
+    border-radius: 400px;
+    border:solid black 10px;
+}
+
+.image-container{
+    text-align: center;
+    /* border: 5px solid black; */
+    padding: 15px;
+}
+
+.card,.card-body{
+    background-color: rgb(255, 255, 255);
+    z-index: 1;
+    width: 580px;
+}
+
+.table{
+    background-color: rgb(255, 255, 255);
+    z-index: 1;
+    width: 1200px;
+    background-color: rgb(191, 233, 255);
+    text-align: center;
+}   

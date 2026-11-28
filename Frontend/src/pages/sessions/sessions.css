@@ -1,0 +1,19 @@
+.session-container{
+    background-size: cover;
+    background-position: center;
+    background-size: 100%;
+    padding-top: 80px;
+}
+ .leftsection{
+    margin-left: 20px;
+    width:100%;
+ }
+
+ .card{
+    z-index: 0;
+ }
+
+
+ button{
+    margin: 10px;
+ }

@@ -1,0 +1,7 @@
+.sessioncontainer{
+    background-image: url(../../images/sessiondetailsback.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 20px;
+    margin-top: 70px;
+}

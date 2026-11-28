@@ -1,0 +1,21 @@
+.managment-container{
+    padding-top: 80px;
+}
+ .rightsection{
+    width:100%;
+ }
+
+ .card{
+    z-index: 0;
+ }
+
+ .buttoncontainer button{
+    background-color:rgb(183, 161, 205);
+    border-radius: 10px;
+    padding: 5px 20px;
+    margin: 5px 20px;
+ }
+
+ button{
+    margin: 10px;
+ }

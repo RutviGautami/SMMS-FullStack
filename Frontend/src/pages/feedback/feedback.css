@@ -1,0 +1,11 @@
+.feedback-container{
+    background-image: url("../../images/feedback.png");
+    background-size: 200%;
+    background-repeat: no-repeat;
+    margin-top: 80px;
+    text-align: center;
+}
+
+.centersection{
+    padding-bottom: 400px;
+}

@@ -1,14 +1,12 @@
-# Node / Express / React
 node_modules/
-client/node_modules/
-server/node_modules/
-client/build/
-build/
-dist/
-
-# Env & Logs
+*/node_modules/
+*.zip
 .env
 .env.*
-*.log
+build/
+dist/
+coverage/
 .DS_Store
 Thumbs.db
+npm-debug.log*
+frontendpro/
