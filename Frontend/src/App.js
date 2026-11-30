@@ -1,5 +1,5 @@
 // src/App.js
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { HashRouter, Routes, Route, Navigate, useParams } from "react-router-dom";
 import './App.css';
 
 import AdminLayout from "./components/adminlayout";
@@ -33,9 +33,7 @@ function ProtectedRoute({ children, roleRequired }) {
   const role = localStorage.getItem("role");
   const userId = localStorage.getItem("id"); // logged in user ID
 
-  // Get the current path segments
-  const pathSegments = window.location.pathname.split("/").filter(Boolean);
-  const paramId = pathSegments[1]; // second segment is :id for student/mentor
+  const { id: paramId } = useParams();
 
   // Admin: only role matters
   if (roleRequired === "Admin" && role !== "Admin") return <Navigate to="/" replace />;
@@ -50,7 +48,7 @@ function ProtectedRoute({ children, roleRequired }) {
 // ------------------- App Component -------------------
 export default function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Routes>
 
         {/* Public login route */}
@@ -107,6 +105,6 @@ export default function App() {
         <Route path="*" element={<Navigate to="/" replace />} />
 
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
